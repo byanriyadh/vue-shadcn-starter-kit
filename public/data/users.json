@@ -1,0 +1,408 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "profile": {
+        "full_name": "Administrator",
+        "name": "Admin",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "1",
+          "name": "Administrator",
+          "code": "ADMIN"
+        }
+      ],
+      "created_at": "2024-01-01T00:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "profile": {
+        "full_name": "Jane Smith",
+        "name": "Jane",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-02T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "3",
+      "name": "Bob Wilson",
+      "email": "bob@example.com",
+      "profile": {
+        "full_name": "Bob Wilson",
+        "name": "Bob",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-03T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "4",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "profile": {
+        "full_name": "Alice Johnson",
+        "name": "Alice",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-04T00:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "5",
+      "name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "profile": {
+        "full_name": "Charlie Brown",
+        "name": "Charlie",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-05T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "6",
+      "name": "David Beckham",
+      "email": "david@example.com",
+      "profile": {
+        "full_name": "David Beckham",
+        "name": "David",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-06T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "7",
+      "name": "Eva Longoria",
+      "email": "eva@example.com",
+      "profile": {
+        "full_name": "Eva Longoria",
+        "name": "Eva",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-07T00:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "8",
+      "name": "Frank Sinatra",
+      "email": "frank@example.com",
+      "profile": {
+        "full_name": "Frank Sinatra",
+        "name": "Frank",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-08T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "9",
+      "name": "Grace Kelly",
+      "email": "grace@example.com",
+      "profile": {
+        "full_name": "Grace Kelly",
+        "name": "Grace",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-09T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "10",
+      "name": "Henry Cavill",
+      "email": "henry@example.com",
+      "profile": {
+        "full_name": "Henry Cavill",
+        "name": "Henry",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-10T00:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "11",
+      "name": "Ivy Park",
+      "email": "ivy@example.com",
+      "profile": {
+        "full_name": "Ivy Park",
+        "name": "Ivy",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-11T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "12",
+      "name": "Jack Sparrow",
+      "email": "jack@example.com",
+      "profile": {
+        "full_name": "Jack Sparrow",
+        "name": "Jack",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-12T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "13",
+      "name": "Kelly Clarkson",
+      "email": "kelly@example.com",
+      "profile": {
+        "full_name": "Kelly Clarkson",
+        "name": "Kelly",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-13T00:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "14",
+      "name": "Leon Bridges",
+      "email": "leon@example.com",
+      "profile": {
+        "full_name": "Leon Bridges",
+        "name": "Leon",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-14T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "15",
+      "name": "Mia Khalifa",
+      "email": "mia@example.com",
+      "profile": {
+        "full_name": "Mia Khalifa",
+        "name": "Mia",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-15T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "16",
+      "name": "Noah Centineo",
+      "email": "noah@example.com",
+      "profile": {
+        "full_name": "Noah Centineo",
+        "name": "Noah",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-16T00:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "17",
+      "name": "Olivia Rodrigo",
+      "email": "olivia@example.com",
+      "profile": {
+        "full_name": "Olivia Rodrigo",
+        "name": "Olivia",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-17T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "18",
+      "name": "Paul McCartney",
+      "email": "paul@example.com",
+      "profile": {
+        "full_name": "Paul McCartney",
+        "name": "Paul",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-18T00:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "19",
+      "name": "Quinn Fabray",
+      "email": "quinn@example.com",
+      "profile": {
+        "full_name": "Quinn Fabray",
+        "name": "Quinn",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-19T00:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "20",
+      "name": "Rachel Berry",
+      "email": "rachel@example.com",
+      "profile": {
+        "full_name": "Rachel Berry",
+        "name": "Rachel",
+        "avatar_url": "",
+        "phone": "+62*****"
+      },
+      "roles": [
+        {
+          "id": "2",
+          "name": "User",
+          "code": "USER"
+        }
+      ],
+      "created_at": "2024-01-20T00:00:00Z",
+      "is_active": true
+    }
+  ],
+  "total": 20,
+  "page": 1,
+  "limit": 10,
+  "total_pages": 2
+}

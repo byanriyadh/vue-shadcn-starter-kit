@@ -1,0 +1,24 @@
+{
+  "data": [
+    {
+      "group": "User Management",
+      "items": [
+        { "id": "1", "name": "View Users", "code": "view_users", "description": "Can view the list of users.", "created_at": "2024-01-01" },
+        { "id": "2", "name": "Create Users", "code": "create_users", "description": "Can create new users.", "created_at": "2024-01-01" },
+        { "id": "3", "name": "Edit Users", "code": "edit_users", "description": "Can edit existing users.", "created_at": "2024-01-01" },
+        { "id": "4", "name": "Delete Users", "code": "delete_users", "description": "Can delete users.", "created_at": "2024-01-01" }
+      ]
+    },
+    {
+      "group": "Role Management",
+      "items": [
+        { "id": "5", "name": "View Roles", "code": "view_roles", "description": "Can view roles.", "created_at": "2024-01-01" },
+        { "id": "6", "name": "Manage Roles", "code": "manage_roles", "description": "Can create, edit, and delete roles.", "created_at": "2024-01-01" }
+      ]
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "limit": 10,
+  "total_pages": 1
+}

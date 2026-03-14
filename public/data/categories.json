@@ -1,0 +1,32 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Electronic gadgets and devices",
+      "created_at": "2024-01-01T08:00:00Z",
+      "parent_id": null
+    },
+    {
+      "id": "2",
+      "name": "Furniture",
+      "slug": "furniture",
+      "description": "Home and office furniture",
+      "created_at": "2024-01-02T09:00:00Z",
+      "parent_id": null
+    },
+    {
+      "id": "3",
+      "name": "Clothing",
+      "slug": "clothing",
+      "description": "Apparel and accessories",
+      "created_at": "2024-01-03T10:00:00Z",
+      "parent_id": null
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "limit": 10,
+  "total_pages": 1
+}

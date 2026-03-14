@@ -1,0 +1,58 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "product_code": "LP-001",
+      "name": "Laptop Pro 14",
+      "slug": "laptop-pro-14",
+      "price": 1500,
+      "image_url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&auto=format&fit=crop&q=60",
+      "is_active": true,
+      "created_at": "2024-02-01T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "product_code": "SP-002",
+      "name": "Smartphone X10",
+      "slug": "smartphone-x10",
+      "price": 800,
+      "image_url": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=60",
+      "created_at": "2024-02-02T11:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "3",
+      "product_code": "CH-003",
+      "name": "Ergonomic Office Chair",
+      "slug": "ergonomic-office-chair",
+      "price": 250,
+      "image_url": "https://images.unsplash.com/photo-1505797149-43b00fe9ee2c?w=500&auto=format&fit=crop&q=60",
+      "created_at": "2024-02-03T12:00:00Z",
+      "is_active": true
+    },
+    {
+      "id": "4",
+      "product_code": "MN-004",
+      "name": "4K Ultra Wide Monitor",
+      "slug": "4k-ultra-wide-monitor",
+      "price": 600,
+      "image_url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500&auto=format&fit=crop&q=60",
+      "created_at": "2024-02-04T13:00:00Z",
+      "is_active": false
+    },
+    {
+      "id": "5",
+      "product_code": "KB-005",
+      "name": "Mechanical Keyboard RGB",
+      "slug": "mechanical-keyboard-rgb",
+      "price": 120,
+      "image_url": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500&auto=format&fit=crop&q=60",
+      "created_at": "2024-02-05T14:00:00Z",
+      "is_active": true
+    }
+  ],
+  "total": 5,
+  "page": 1,
+  "limit": 10,
+  "total_pages": 1
+}

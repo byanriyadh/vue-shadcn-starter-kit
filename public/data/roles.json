@@ -1,0 +1,56 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "Administrator",
+      "code": "ADMIN",
+      "description": "Full access to all system resources and settings.",
+      "permissions": [
+        {
+          "id": "1",
+          "name": "View Users",
+          "code": "view_users",
+          "group": "User Management"
+        },
+        {
+          "id": "2",
+          "name": "Create Users",
+          "code": "create_users",
+          "group": "User Management"
+        },
+        {
+          "id": "3",
+          "name": "Edit Users",
+          "code": "edit_users",
+          "group": "User Management"
+        },
+        {
+          "id": "4",
+          "name": "Delete Users",
+          "code": "delete_users",
+          "group": "User Management"
+        }
+      ],
+      "is_active": true
+    },
+    {
+      "id": "2",
+      "name": "User",
+      "code": "USER",
+      "description": "Standard user access with limited permissions.",
+      "permissions": [
+        {
+          "id": "1",
+          "name": "View Users",
+          "code": "view_users",
+          "group": "User Management"
+        }
+      ],
+      "is_active": false
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "limit": 10,
+  "total_pages": 1
+}
